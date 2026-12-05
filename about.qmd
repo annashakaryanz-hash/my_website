@@ -1,0 +1,28 @@
+---
+title: "Лесные жители, которые любят зиму"
+---
+
+![Заяц](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4mZtjXTKTqeVbLrTRxAlutBJogc8hNXG5sZDc5Gaxvyskk6BQHjpE0HXj&s=10)
+![Лиса](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUh5GhGPVd60Il02SvRsZ4vt4f_y27Kefj1LHq316URyO-RCeeoq_cQ_8&s=10)
+
+::: callout-caution
+## Не подходить
+
+Переносят бешенство
+:::
+```{r}
+library(ggplot2)
+
+data <- data.frame(
+  month = c("Декабрь", "Январь", "Февраль"),
+  temperature = c(-5, -10, -7)
+)
+
+ggplot(data, aes(x = month, y = temperature)) +
+  geom_col(fill = "blue") +
+  labs(
+    title = "Температура зимой",
+    x = "Месяц",
+    y = "°C"
+  )
+```
